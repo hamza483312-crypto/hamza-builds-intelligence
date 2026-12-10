@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The portfolio is a standalone static site in `public/portfolio/` (`index.html`, `style.css`, `script.js`, no libraries); edit those files, not React routes. Why: the owner asked for plain HTML/CSS/JS they can host on GitHub Pages.
+- `src/routes/index.tsx` only redirects `/` to `/portfolio/index.html`. Why: keeps the preview showing the static site.
+- Contact details and GitHub links are set once in the `SITE` object at the top of `script.js` and applied via `data-link`, `data-text` and `data-repo` attributes. Why: one place to edit.
+- After changing the static files, refresh the downloadable copy in the user's Files as a new version.
